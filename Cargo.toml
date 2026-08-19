@@ -12,7 +12,7 @@ edition = "2018"
 
 [dependencies]
 anyhow = "1.0.86"
-codegen = "0.2.0"
+codegen = "0.3.0"
 prost-build = "0.13.2"
 structopt = "0.3.26"
 walkdir = "2.5.0"
